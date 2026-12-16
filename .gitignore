@@ -1,2 +1,3 @@
 .venv-chart/
 __pycache__/
+.pytest_cache/

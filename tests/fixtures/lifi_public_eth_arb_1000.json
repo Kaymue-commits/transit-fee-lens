@@ -1,0 +1,86 @@
+{
+ "tool": "polymerStandard",
+ "estimate": {
+  "tool": "polymerStandard",
+  "approvalAddress": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
+  "toAmountMin": "997500000",
+  "toAmount": "997500000",
+  "fromAmount": "1000000000",
+  "feeCosts": [
+   {
+    "name": "LIFI Fixed Fee",
+    "description": "Fixed LIFI fee, independent of any other fee",
+    "token": {
+     "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+     "chainId": 1,
+     "symbol": "USDC",
+     "decimals": 6,
+     "name": "USD Coin",
+     "coinKey": "USDC",
+     "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48/logo.png",
+     "priceUSD": "0.9983519627",
+     "tags": [
+      "stablecoin"
+     ],
+     "verificationStatus": "verified",
+     "verificationStatusBreakdown": [
+      {
+       "provider": "hypernative",
+       "result": "verified",
+       "providerResult": "accept"
+      }
+     ]
+    },
+    "amount": "2500000",
+    "amountUSD": "2.4959",
+    "percentage": "0.0025",
+    "included": true,
+    "feeSplit": {
+     "lifiFee": "2500000",
+     "integratorFee": "0",
+     "recipients": [
+      {
+       "name": "lifi",
+       "type": "FIXED",
+       "fee": "2500000"
+      }
+     ]
+    }
+   }
+  ],
+  "gasCosts": [
+   {
+    "type": "SEND",
+    "price": "208402248",
+    "estimate": "270711",
+    "limit": "351924",
+    "amount": "56416780958328",
+    "amountUSD": "0.0764",
+    "token": {
+     "address": "0x0000000000000000000000000000000000000000",
+     "chainId": 1,
+     "symbol": "ETH",
+     "decimals": 18,
+     "name": "ETH",
+     "coinKey": "ETH",
+     "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2/logo.png",
+     "priceUSD": "1353.4",
+     "tags": [
+      "major_asset"
+     ],
+     "verificationStatus": "verified",
+     "verificationStatusBreakdown": [
+      {
+       "provider": "hypernative",
+       "result": "verified",
+       "providerResult": "accept"
+      }
+     ]
+    }
+   }
+  ],
+  "executionDuration": 1080,
+  "fromAmountUSD": "998.3520",
+  "toAmountUSD": "997.7600"
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "result": 0,
+ "message": "Success",
+ "data": {
+  "requestId": "swap_1797453203653_006ixumnX8Mt0iU5DXe3_",
+  "srcToken": "T9yD14Nj9j7xAB4dbGeiX9h8unkKHxuWwb",
+  "dstToken": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+  "sender": "T9yD14Nj9j7xAB4dbGeiX9h8unkKHxuWwb",
+  "to": "T9yD14Nj9j7xAB4dbGeiX9h8unkKHxuWwb",
+  "amountIn": "3570090000",
+  "usedAmountIn": "3570090000",
+  "part": 1,
+  "feeRate": 0,
+  "normalFee": 0,
+  "fee": 0,
+  "totalAmountOut": "996998460",
+  "totalAmountOutMin": "987028475",
+  "simulateTotalAmountOut": 0,
+  "simulateTotalAmountOutMin": 0,
+  "upgradeAmountOutMin": false,
+  "impact": "0.0001",
+  "dexs": [
+   {
+    "amountIn": "3559379730",
+    "amountOut": "996998460",
+    "exchange": "SunSwapV3",
+    "partPrice": "0.2801045506881054244807985126105103710000",
+    "ratio": 100
+   }
+  ],
+  "dexPath": [
+   "SunSwapV3:100"
+  ],
+  "baseToken": [
+   {
+    "symbol": "USDT",
+    "address": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+    "decimals": 6
+   },
+   {
+    "symbol": "TUSD",
+    "address": "TUpMhErZL2fhh4sVNULAbNKLokS4GjC1F4",
+    "decimals": 18
+   },
+   {
+    "symbol": "TRX",
+    "address": "TNUC9Qb1rRpS5CbWLmNMxXBjyFoydXjWFR",
+    "decimals": 6
+   },
+   {
+    "symbol": "JST",
+    "address": "TCFLL5dx5ZJdKnWuesXxi1VPwjLVmWZZy9",
+    "decimals": 18
+   },
+   {
+    "symbol": "USDC",
+    "address": "TEkxiTehnzSmSe2XqrBj4w32RUN966rdz8",
+    "decimals": 6
+   },
+   {
+    "symbol": "USDD",
+    "address": "TPYmHEhy5n8TCEfYGqW2rPxsghSfzghPDn",
+    "decimals": 18
+   },
+   {
+    "symbol": "SUN",
+    "address": "TSSMHYeV2uE9qYH95DqyoCuNCzEL1NvU3S",
+    "decimals": 18
+   },
+   {
+    "symbol": "USD1",
+    "address": "TPFqcBAaaUMCSVRCqPaQ9QnzKhmuoLR6Rc",
+    "decimals": 18
+   }
+  ],
+  "amounts": [
+   {
+    "exchange": "Transit",
+    "icon_url": "https://tp-statics.tokenpocket.pro/logo/dapp/transit.png",
+    "amountOut": "996998460"
+   }
+  ],
+  "approveContract": "TGnC7LMji8hBpyvZt1TTEJhVpAZ5HFyJ3r",
+  "aggregator": "TGnC7LMji8hBpyvZt1TTEJhVpAZ5HFyJ3r",
+  "data": {
+   "contract": "TGnC7LMji8hBpyvZt1TTEJhVpAZ5HFyJ3r",
+   "issuer": "T9yD14Nj9j7xAB4dbGeiX9h8unkKHxuWwb",
+   "fun": "swapExactInput(address[],string[],uint256[],uint24[],(uint256,uint256,address,uint256))",
+   "options": {
+    "callValue": "3570090000",
+    "feeLimit": 100000000
+   },
+   "parameter": [
+    {
+     "type": "address[]",
+     "value": [
+      "0x0000000000000000000000000000000000000000",
+      "0x891cdb91d149f23b1a45d9c5ca78a88d0cb44c18",
+      "0xa614f803b6fd780986a42c78ec9c7f77e6ded13c"
+     ]
+    },
+    {
+     "type": "string[]",
+     "value": [
+      "v2",
+      "v3"
+     ]
+    },
+    {
+     "type": "uint256[]",
+     "value": [
+      2,
+      1
+     ]
+    },
+    {
+     "type": "uint24[]",
+     "value": [
+      0,
+      500,
+      0
+     ]
+    },
+    {
+     "type": "(uint256,uint256,address,uint256)",
+     "value": [
+      "3570090000",
+      "987028475",
+      "0x0000000000000000000000000000000000000000",
+      1797454404
+     ]
+    }
+   ]
+  },
+  "estimate": {
+   "gas": 0,
+   "amountOut": 0
+  },
+  "simulate": {}
+ },
+ "error": null
+}

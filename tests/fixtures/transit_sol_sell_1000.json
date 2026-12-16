@@ -1,0 +1,58 @@
+{
+ "result": 0,
+ "message": "Success",
+ "data": {
+  "requestId": "swap_1797453163028_hSvMWuukHZ9MBtx52xBpp",
+  "srcToken": "So11111111111111111111111111111111111111112",
+  "dstToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "sender": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+  "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+  "amountIn": "18571400000",
+  "usedAmountIn": "18571400000",
+  "part": 1,
+  "feeRate": 0.003,
+  "normalFee": "3000660",
+  "fee": "3000660",
+  "totalAmountOut": "997219448",
+  "totalAmountOutMin": "987247254",
+  "simulateTotalAmountOut": 0,
+  "simulateTotalAmountOutMin": 0,
+  "upgradeAmountOutMin": false,
+  "impact": "0.0000076433620725951637827159",
+  "dexs": [
+   {
+    "amountIn": "18571400000",
+    "amountOut": "997219448",
+    "bestPath": [
+     "So11111111111111111111111111111111111111112",
+     "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    ],
+    "exchange": [
+     {
+      "dexName": "Jupiter",
+      "iconUrl": "https://hk.tpstatic.net/dapp/tokenpocket-1702954974433.jpg"
+     }
+    ],
+    "partPrice": "0",
+    "ratio": 100
+   }
+  ],
+  "amounts": [
+   {
+    "exchange": "Jupiter",
+    "icon_url": "https://hk.tpstatic.net/dapp/tokenpocket-1702954974433.jpg",
+    "amountOut": "997219448"
+   },
+   {
+    "exchange": "Transit",
+    "icon_url": "https://tp-statics.tokenpocket.pro/logo/dapp/transit.png",
+    "amountOut": "992496575"
+   }
+  ],
+  "aggregator": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+  "gasLimit": 0,
+  "dynamicSlippage": false,
+  "slippage": 100
+ },
+ "error": null
+}

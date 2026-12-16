@@ -1,0 +1,96 @@
+kind,route,asset,bridge,ok,out,amount_in,message,fetched_at_utc
+bridge_scan,Ethereum->Arbitrum,USDC,METAPATH,False,,1000.0,5000: Internal error,2026-12-16T20:42:21+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,CBRIDGE,False,,1000.0,4100: unsupported trade,2026-12-16T20:42:23+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,CCTP,True,996.835094,1000.0,,2026-12-16T20:42:24+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,LINEABRIDGE,False,,1000.0,4101: unsupported chain:42161,2026-12-16T20:42:25+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,LIFI,True,994.403203,1000.0,,2026-12-16T20:42:26+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,Orbiter,False,,1000.0,4101: unsupported token:0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,2026-12-16T20:42:29+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,Meson,False,,1000.0,4101: unsupported chain:1,2026-12-16T20:42:30+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,Owlto,False,,1000.0,5000: Internal error,2026-12-16T20:42:31+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,ButterSwap,False,,1000.0,5000: Internal error,2026-12-16T20:42:33+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,Across,False,,1000.0,4101: unsupported chain:1,2026-12-16T20:42:34+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,Relay,False,,1000.0,5000: Internal error,2026-12-16T20:42:35+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,MySonic,False,,1000.0,4103: unsupported chain:1,2026-12-16T20:42:36+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,USDT0,False,,1000.0,4101: unsupported chain:1,2026-12-16T20:42:37+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,OpenUSDT,False,,1000.0,4103: unsupported chain:1,2026-12-16T20:42:38+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,Omni,False,,1000.0,4103: Invalid bridge:Omni,2026-12-16T20:42:40+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,Changelly,False,,1000.0,4103: Invalid bridge:Changelly,2026-12-16T20:42:41+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,HifiSwap,False,,1000.0,4103: Invalid bridge:HifiSwap,2026-12-16T20:42:42+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,SwapKit,False,,1000.0,4103: Invalid bridge:SwapKit,2026-12-16T20:42:44+00:00
+bridge_scan,Ethereum->Arbitrum,USDC,deBridge,False,,1000.0,4103: Invalid bridge:deBridge,2026-12-16T20:42:45+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,METAPATH,False,,0.5,5000: Internal error,2026-12-16T20:42:46+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,CBRIDGE,False,,0.5,4101: unsupported token:0x0000000000000000000000000000000000000000,2026-12-16T20:42:47+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,CCTP,False,,0.5,4101: unsupported token:0x0000000000000000000000000000000000000000,2026-12-16T20:42:48+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,LINEABRIDGE,False,,0.5,4101: unsupported chain:42161,2026-12-16T20:42:49+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,LIFI,True,0.49720825348619413,0.5,,2026-12-16T20:42:51+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,Orbiter,False,,0.5,4101: unsupported token:0x0000000000000000000000000000000000000000,2026-12-16T20:42:53+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,Meson,False,,0.5,4101: unsupported chain:1,2026-12-16T20:42:54+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,Owlto,False,,0.5,5000: Internal error,2026-12-16T20:42:55+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,ButterSwap,False,,0.5,5000: Internal error,2026-12-16T20:42:56+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,Across,False,,0.5,4101: unsupported chain:1,2026-12-16T20:42:58+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,Relay,False,,0.5,5000: Internal error,2026-12-16T20:42:59+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,MySonic,False,,0.5,4103: unsupported chain:1,2026-12-16T20:43:00+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,USDT0,False,,0.5,4101: unsupported chain:1,2026-12-16T20:43:01+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,OpenUSDT,False,,0.5,4103: unsupported chain:1,2026-12-16T20:43:02+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,Omni,False,,0.5,4103: Invalid bridge:Omni,2026-12-16T20:43:04+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,Changelly,False,,0.5,4103: Invalid bridge:Changelly,2026-12-16T20:43:05+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,HifiSwap,False,,0.5,4103: Invalid bridge:HifiSwap,2026-12-16T20:43:06+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,SwapKit,False,,0.5,4103: Invalid bridge:SwapKit,2026-12-16T20:43:07+00:00
+bridge_scan,Ethereum->Arbitrum,ETH,deBridge,False,,0.5,4103: Invalid bridge:deBridge,2026-12-16T20:43:09+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,METAPATH,False,,1000.0,5000: Internal error,2026-12-16T20:43:10+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,CBRIDGE,False,,1000.0,4100: unsupported trade,2026-12-16T20:43:11+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,CCTP,False,,1000.0,4103: unsupported chain:56,2026-12-16T20:43:12+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,LINEABRIDGE,False,,1000.0,4103: unsupported chain:56,2026-12-16T20:43:13+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,LIFI,True,994.392815,1000.0,,2026-12-16T20:43:15+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,Orbiter,False,,1000.0,4101: unsupported token:0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d,2026-12-16T20:43:17+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,Meson,False,,1000.0,4100: quote failed,2026-12-16T20:43:18+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,Owlto,False,,1000.0,5000: Internal error,2026-12-16T20:43:22+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,ButterSwap,False,,1000.0,5000: Internal error,2026-12-16T20:43:23+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,Across,False,,1000.0,4101: unsupported chain:56,2026-12-16T20:43:24+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,Relay,False,,1000.0,5000: Internal error,2026-12-16T20:43:25+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,MySonic,False,,1000.0,4103: unsupported chain:56,2026-12-16T20:43:26+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,USDT0,False,,1000.0,4101: unsupported chain:56,2026-12-16T20:43:28+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,OpenUSDT,False,,1000.0,4103: unsupported chain:56,2026-12-16T20:43:29+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,Omni,False,,1000.0,4103: Invalid bridge:Omni,2026-12-16T20:43:30+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,Changelly,False,,1000.0,4103: Invalid bridge:Changelly,2026-12-16T20:43:31+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,HifiSwap,False,,1000.0,4103: Invalid bridge:HifiSwap,2026-12-16T20:43:33+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,SwapKit,False,,1000.0,4103: Invalid bridge:SwapKit,2026-12-16T20:43:34+00:00
+bridge_scan,BNB Chain->Arbitrum,USDC,deBridge,False,,1000.0,4103: Invalid bridge:deBridge,2026-12-16T20:43:35+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,METAPATH,False,,1000.0,5000: Internal error,2026-12-16T20:43:36+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,CBRIDGE,True,997.0,1000.0,,2026-12-16T20:43:37+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,CCTP,False,,1000.0,4101: unsupported chain:56,2026-12-16T20:43:39+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,LINEABRIDGE,False,,1000.0,4101: unsupported chain:56,2026-12-16T20:43:40+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,LIFI,True,994.405424,1000.0,,2026-12-16T20:43:43+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,Orbiter,False,,1000.0,4101: unsupported token:0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,2026-12-16T20:43:45+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,Meson,False,,1000.0,4101: unsupported chain:1,2026-12-16T20:43:46+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,Owlto,False,,1000.0,5000: Internal error,2026-12-16T20:43:47+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,ButterSwap,False,,1000.0,5000: Internal error,2026-12-16T20:43:48+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,Across,False,,1000.0,4101: unsupported chain:1,2026-12-16T20:43:49+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,Relay,False,,1000.0,5000: Internal error,2026-12-16T20:43:50+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,MySonic,False,,1000.0,4103: unsupported chain:1,2026-12-16T20:43:51+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,USDT0,False,,1000.0,4101: unsupported chain:1,2026-12-16T20:43:52+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,OpenUSDT,False,,1000.0,4103: unsupported chain:1,2026-12-16T20:43:53+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,Omni,False,,1000.0,4103: Invalid bridge:Omni,2026-12-16T20:43:55+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,Changelly,False,,1000.0,4103: Invalid bridge:Changelly,2026-12-16T20:43:56+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,HifiSwap,False,,1000.0,4103: Invalid bridge:HifiSwap,2026-12-16T20:43:57+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,SwapKit,False,,1000.0,4103: Invalid bridge:SwapKit,2026-12-16T20:43:58+00:00
+bridge_scan,Ethereum->BNB Chain,USDC,deBridge,False,,1000.0,4103: Invalid bridge:deBridge,2026-12-16T20:43:59+00:00
+bridge_scan,Base->Polygon,USDC,METAPATH,False,,1000.0,4103: unsupported chain:8453,2026-12-16T20:44:00+00:00
+bridge_scan,Base->Polygon,USDC,CBRIDGE,False,,1000.0,4103: unsupported chain:8453,2026-12-16T20:44:02+00:00
+bridge_scan,Base->Polygon,USDC,CCTP,True,996.813437,1000.0,,2026-12-16T20:44:03+00:00
+bridge_scan,Base->Polygon,USDC,LINEABRIDGE,False,,1000.0,4103: unsupported chain:8453,2026-12-16T20:44:04+00:00
+bridge_scan,Base->Polygon,USDC,LIFI,True,994.4075,1000.0,,2026-12-16T20:44:06+00:00
+bridge_scan,Base->Polygon,USDC,Orbiter,False,,1000.0,4101: unsupported token:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913,2026-12-16T20:44:09+00:00
+bridge_scan,Base->Polygon,USDC,Meson,False,,1000.0,4100: quote failed,2026-12-16T20:44:10+00:00
+bridge_scan,Base->Polygon,USDC,Owlto,False,,1000.0,5000: Internal error,2026-12-16T20:44:14+00:00
+bridge_scan,Base->Polygon,USDC,ButterSwap,False,,1000.0,5000: Internal error,2026-12-16T20:44:15+00:00
+bridge_scan,Base->Polygon,USDC,Across,True,993.895241,1000.0,,2026-12-16T20:44:17+00:00
+bridge_scan,Base->Polygon,USDC,Relay,False,,1000.0,5000: Internal error,2026-12-16T20:44:18+00:00
+bridge_scan,Base->Polygon,USDC,MySonic,False,,1000.0,4103: unsupported chain:8453,2026-12-16T20:44:19+00:00
+bridge_scan,Base->Polygon,USDC,USDT0,False,,1000.0,4101: unsupported chain:8453,2026-12-16T20:44:20+00:00
+bridge_scan,Base->Polygon,USDC,OpenUSDT,False,,1000.0,4101: unsupported chain:137,2026-12-16T20:44:21+00:00
+bridge_scan,Base->Polygon,USDC,Omni,False,,1000.0,4103: Invalid bridge:Omni,2026-12-16T20:44:23+00:00
+bridge_scan,Base->Polygon,USDC,Changelly,False,,1000.0,4103: Invalid bridge:Changelly,2026-12-16T20:44:24+00:00
+bridge_scan,Base->Polygon,USDC,HifiSwap,False,,1000.0,4103: Invalid bridge:HifiSwap,2026-12-16T20:44:25+00:00
+bridge_scan,Base->Polygon,USDC,SwapKit,False,,1000.0,4103: Invalid bridge:SwapKit,2026-12-16T20:44:26+00:00
+bridge_scan,Base->Polygon,USDC,deBridge,False,,1000.0,4103: Invalid bridge:deBridge,2026-12-16T20:44:28+00:00

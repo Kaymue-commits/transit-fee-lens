@@ -56,6 +56,10 @@ class Quote:
     fee_out_token: float = 0.0       # fee amount when fee_side == "output", in output-token units
     candidates: str = ""             # router candidates Transit compared, e.g. "Jupiter:53.58|Transit:53.57"
     chosen: str = ""                 # candidate with the best quote
+    route_in_ratio: float | None = None   # sum(route leg amountIn) / amountIn, read from dexs[] or simulate.routes[]
+    n_channels: int = 0              # parallel route legs actually used (dexs[] or simulate routes[])
+    dex_names: str = ""              # venues named in the response ("|"-joined), may be empty on some chains
+    hops: int = 0                    # longest path length (tokens - 1) among route legs, when exposed
 
     @property
     def fee_in_token(self) -> float:
@@ -93,8 +97,52 @@ def _get(url: str, params: dict, timeout: float = 20.0) -> dict:
         return json.loads(r.read().decode())
 
 
+def route_info(d: dict, raw_in: int) -> tuple[int, str, int, float | None]:
+    """Return (n_channels, dex_names, hops, route_in_ratio) from either dexs[] or simulate.routes[]."""
+    names: list[str] = []
+    hops = 0
+    legs_in = 0
+    n = 0
+    dexs = d.get("dexs") or []
+    for x in dexs:
+        n += 1
+        ex = x.get("exchange")
+        if isinstance(ex, list):
+            names += [str(e.get("dexName")) for e in ex if isinstance(e, dict) and e.get("dexName")]
+        elif isinstance(ex, str) and ex:
+            names.append(ex)
+        bp = x.get("bestPath") or []
+        hops = max(hops, max(len(bp) - 1, 1) if bp else 1)
+        try:
+            legs_in += int(x.get("amountIn") or 0)
+        except (TypeError, ValueError):
+            pass
+    if not dexs:
+        try:
+            routes = (((d.get("simulate") or {}).get("data") or {}).get("data") or {}).get("routes") or []
+        except AttributeError:
+            routes = []
+        for r in routes:
+            n += 1
+            pa = r.get("path_array") or []
+            hops = max(hops, max(len(pa) - 1, 1) if pa else 1)
+            for pinfo in (r.get("pool_info_map") or {}).values():
+                if pinfo.get("pair_type"):
+                    names.append(str(pinfo["pair_type"]))
+            try:
+                legs_in += int(r.get("amount_in") or 0)
+            except (TypeError, ValueError):
+                pass
+    ratio = (legs_in / raw_in) if (legs_in and raw_in) else None
+    seen: list[str] = []
+    for nm in names:
+        if nm not in seen:
+            seen.append(nm)
+    return n, "|".join(seen), hops, ratio
+
+
 def parse_transit(pair: str, payload: dict, dec_in: int, dec_out: int, amount_in: float,
-                  fetched_at: str) -> Quote:
+                  fetched_at: str, chain: str | None = None) -> Quote:
     if payload.get("result") != 0 or not payload.get("data"):
         raise ValueError(f"Transit error for {pair}: {payload.get('message')}")
     d = payload["data"]
@@ -113,13 +161,15 @@ def parse_transit(pair: str, payload: dict, dec_in: int, dec_out: int, amount_in
     if amounts:
         best = max(amounts, key=lambda a: int(a.get("amountOut", 0)))
         chosen = str(best.get("exchange"))
+    n_ch, dex_names, hops, ratio = route_info(d, raw_in)
     return Quote(
+        route_in_ratio=ratio, n_channels=n_ch, dex_names=dex_names, hops=hops,
         fee_side=fee_side,
         fee_out_token=(fee_raw / 10 ** dec_out) if fee_side == "output" else 0.0,
         candidates=cands,
         chosen=chosen,
         pair=pair,
-        chain=PAIRS[pair][0] if pair in PAIRS else "?",
+        chain=chain or (PAIRS[pair][0] if pair in PAIRS else "?"),
         amount_in=amount_in,
         used_amount_in=used / 10 ** dec_in,
         fee_rate=float(d.get("feeRate", 0)),

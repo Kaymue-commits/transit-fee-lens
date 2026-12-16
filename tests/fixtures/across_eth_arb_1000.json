@@ -1,0 +1,59 @@
+{
+ "estimatedFillTimeSec": 1,
+ "capitalFeePct": "100000000000000",
+ "capitalFeeTotal": "100000",
+ "relayGasFeePct": "4864000000000",
+ "relayGasFeeTotal": "4864",
+ "relayFeePct": "104864000000000",
+ "relayFeeTotal": "104864",
+ "lpFeePct": "0",
+ "timestamp": "1797453395",
+ "isAmountTooLow": false,
+ "quoteBlock": "26645320",
+ "exclusiveRelayer": "0x394311A6Aaa0D8E3411D8b62DE4578D41322d1bD",
+ "exclusivityDeadline": 1797453567,
+ "spokePoolAddress": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
+ "destinationSpokePoolAddress": "0xe35e9842fceaCA96570B734083f4a58e8F7C5f2A",
+ "totalRelayFee": {
+  "pct": "104864000000000",
+  "total": "104864"
+ },
+ "relayerCapitalFee": {
+  "pct": "100000000000000",
+  "total": "100000"
+ },
+ "relayerGasFee": {
+  "pct": "4864000000000",
+  "total": "4864"
+ },
+ "lpFee": {
+  "pct": "0",
+  "total": "0"
+ },
+ "internalizedSwapFee": {
+  "pct": "0",
+  "total": "0"
+ },
+ "limits": {
+  "minDeposit": "500229",
+  "maxDeposit": "255551435491",
+  "maxDepositInstant": "57292229174",
+  "maxDepositShortDelay": "255551435491",
+  "recommendedDepositInstant": "57292229174"
+ },
+ "fillDeadline": "1797460595",
+ "outputAmount": "999895136",
+ "inputToken": {
+  "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+  "symbol": "USDC",
+  "decimals": 6,
+  "chainId": 1
+ },
+ "outputToken": {
+  "address": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+  "symbol": "USDC",
+  "decimals": 6,
+  "chainId": 42161
+ },
+ "id": "x8cxz-1797453543693-61cc02ee7539"
+}

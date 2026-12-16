@@ -1,0 +1,22 @@
+{
+ "result": 0,
+ "message": "Success",
+ "data": {
+  "exchange": "LIFI",
+  "amountIn": "1000000000",
+  "amountOut": "994403187",
+  "chainID": "1",
+  "destChainID": "42161",
+  "crossPool": "-",
+  "data": "0x6b3ec41600000000000000000000000000000000000000000000000000...[trimmed for fixture]",
+  "fee": "5.596813",
+  "feeRate": "-",
+  "price": "-",
+  "relayerFee": "0",
+  "router": "0x07964f135f276412b3182a3B2407b8dd45000000",
+  "to": "0x000000000000000000000000000000000000dEaD",
+  "token0": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+  "token1": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831"
+ },
+ "error": null
+}

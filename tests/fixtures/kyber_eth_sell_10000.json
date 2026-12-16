@@ -1,0 +1,159 @@
+{
+ "code": 0,
+ "message": "successfully",
+ "data": {
+  "routeSummary": {
+   "tokenIn": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "amountIn": "7396350000000000000",
+   "amountInUsd": "9997.931829317515",
+   "tokenOut": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "amountOut": "10000304545",
+   "amountOutUsd": "9999.180471955788",
+   "gas": "1115480",
+   "gasPrice": "165983971",
+   "gasUsd": "0.25027683576173254",
+   "l1FeeUsd": "0",
+   "extraFee": {
+    "feeAmount": "",
+    "chargeFeeBy": "",
+    "isInBps": false,
+    "feeReceiver": ""
+   },
+   "route": [
+    [
+     {
+      "pool": "0x4367985a63063fc970b009c6e599e9225181f551_0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2_0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "tokenIn": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "tokenOut": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "swapAmount": "7396350000000000000",
+      "amountOut": "10011570756",
+      "exchange": "goliath-prop",
+      "poolType": "titan-prop",
+      "poolExtra": {
+       "blockNumber": 26645301,
+       "venue": "0x4367985a63063fc970b009c6e599e9225181f551"
+      },
+      "extra": {
+       "_ce": {
+        "prCnt": 2,
+        "tgtAmtOut": "10011570756",
+        "ces": [
+         {
+          "pool": "0xf6d5b2fefec7b420d9990b95790adfd3d4c4f977_0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2_0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "tokenIn": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "tokenOut": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "swapAmount": "7396350000000000000",
+          "amountOut": "10009684306",
+          "exchange": "fermi",
+          "poolType": "fermi",
+          "poolExtra": {
+           "blockNumber": 26645301,
+           "lut": 1797453160,
+           "fS": "0xf6d5b2fefec7b420d9990b95790adfd3d4c4f977",
+           "fW": "0x445a7aff23678ee4e0b06a15d3ee62426f34fdad"
+          },
+          "extra": null,
+          "gas": 184671
+         },
+         {
+          "pool": "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+          "tokenIn": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "tokenOut": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "swapAmount": "7396350000000000000",
+          "amountOut": "10007768711",
+          "exchange": "uniswapv3",
+          "poolType": "uniswapv3",
+          "poolExtra": {
+           "swapFee": 500,
+           "priceLimit": "4295558253",
+           "blockNumber": 26645297,
+           "sB": 26645297
+          },
+          "extra": {
+           "rAI": "0",
+           "nSqrtRx96": "2914575186571930432424868",
+           "nT": -204218
+          },
+          "gas": 109334
+         },
+         {
+          "pool": "0x00000003f1ec2379e79f58e12ec6c4f51ee92149_0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2_0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "tokenIn": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "tokenOut": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "swapAmount": "7396350000000000000",
+          "amountOut": "10009286610",
+          "exchange": "tempest-prop",
+          "poolType": "titan-prop",
+          "poolExtra": {
+           "blockNumber": 26645301,
+           "venue": "0x00000003f1ec2379e79f58e12ec6c4f51ee92149"
+          },
+          "extra": null,
+          "gas": 260985
+         }
+        ]
+       },
+       "_cs": "15452409196936767000",
+       "_ts": "1797453165",
+       "ri": "b453aa56Q2xE15ZR"
+      },
+      "gas": 300000
+     },
+     {
+      "pool": "0x2b21c65d9a7dc6926ee330a1c6e5a8037fd81774f3dc066536f800128e39f634",
+      "tokenIn": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "tokenOut": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "swapAmount": "10011570756",
+      "amountOut": "10000304545",
+      "exchange": "uniswap-v4-stable-stable",
+      "poolType": "uniswap-v4",
+      "poolExtra": {
+       "blockNumber": 26645297,
+       "router": "0x66a9893cc07d91d95644aedd05d03f95e1dba8af",
+       "permit2Addr": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+       "tokenIn": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+       "tokenOut": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+       "fee": 8388608,
+       "tickSpacing": 1,
+       "hookAddress": "0x0000113dcf4add69999fad8f20f2b63f979bfcc0",
+       "hookData": "",
+       "priceLimit": "1461446703485210103287273052203988822378723970341",
+       "manager": "0x000000000004444c5dc75cb358380d2e3de08a90",
+       "sB": 26645299
+      },
+      "extra": {
+       "HookSwapInfo": {},
+       "_ss": {
+        "pool": "0xf6d5b2fefec7b420d9990b95790adfd3d4c4f977_0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48_0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "tokenIn": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "tokenOut": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "swapAmount": "10011570756",
+        "amountOut": "10000324975",
+        "exchange": "fermi",
+        "poolType": "fermi",
+        "poolExtra": {
+         "blockNumber": 26645301,
+         "lut": 1797453160,
+         "fS": "0xf6d5b2fefec7b420d9990b95790adfd3d4c4f977",
+         "fW": "0x445a7aff23678ee4e0b06a15d3ee62426f34fdad"
+        },
+        "extra": null,
+        "gas": 184671
+       },
+       "nSqrtRx96": "79272904377311501645573945408",
+       "nT": 11,
+       "rAI": "0"
+      },
+      "gas": 143314
+     }
+    ]
+   ],
+   "routerAddress": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+   "routeID": "b453aa56Q2xE15ZR",
+   "checksum": "15452409196936767000",
+   "timestamp": 1797453165
+  },
+  "routerAddress": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5"
+ },
+ "requestId": "b453aa56-436c-44d7-9651-28c30667ff13"
+}

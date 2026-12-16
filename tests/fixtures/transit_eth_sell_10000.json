@@ -1,0 +1,163 @@
+{
+ "result": 0,
+ "message": "Success",
+ "data": {
+  "requestId": "swap_1797453164980_ffXXR6cWcuDkpuPcsZJLu",
+  "srcToken": "0x0000000000000000000000000000000000000000",
+  "dstToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+  "sender": "0x000000000000000000000000000000000000dEaD",
+  "to": "0x000000000000000000000000000000000000dEaD",
+  "amountIn": "7396350000000000000",
+  "usedAmountIn": "7374160950000000000",
+  "part": 1,
+  "feeRate": 0.003,
+  "normalFee": "22189050000000000",
+  "fee": "22189050000000000",
+  "totalAmountOut": "9969057612",
+  "totalAmountOutMin": "9869367035",
+  "simulateTotalAmountOut": 0,
+  "simulateTotalAmountOutMin": 0,
+  "upgradeAmountOutMin": false,
+  "impact": "0.000004683269288295",
+  "dexs": [],
+  "dexPath": [],
+  "baseToken": [
+   {
+    "symbol": "USDT",
+    "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+    "decimals": 6
+   },
+   {
+    "symbol": "USDC",
+    "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "decimals": 6
+   },
+   {
+    "symbol": "DAI",
+    "address": "0x6B175474E89094C44Da98b954EedeAC495271d0F",
+    "decimals": 18
+   },
+   {
+    "symbol": "WETH",
+    "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    "decimals": 18
+   },
+   {
+    "symbol": "UNI",
+    "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+    "decimals": 18
+   },
+   {
+    "symbol": "LINK",
+    "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+    "decimals": 18
+   },
+   {
+    "symbol": "BAL",
+    "address": "0xba100000625a3754423978a60c9317c58a424e3D",
+    "decimals": 18
+   },
+   {
+    "symbol": "USD1",
+    "address": "0x8d0D000Ee44948FC98c9B98A4FA4921476f08B0d",
+    "decimals": 18
+   }
+  ],
+  "amounts": [
+   {
+    "exchange": "Transit",
+    "icon_url": "https://tp-statics.tokenpocket.pro/logo/dapp/transit.png",
+    "amountOut": "9969057612"
+   }
+  ],
+  "approveContract": "0x07964f135f276412b3182a3B2407b8dd45000000",
+  "aggregator": "0x07964f135f276412b3182a3B2407b8dd45000000",
+  "data": "0xd808d88900000000000000000000000000000000000000000000000000...[trimmed for fixture]",
+  "estimate": {
+   "gas": 0,
+   "amountOut": 0
+  },
+  "simulate": {
+   "error": null,
+   "data": {
+    "code": 0,
+    "message": "success",
+    "data": {
+     "price_impact": "4683269288295",
+     "routes": [
+      {
+       "amount_in": "7374160950000000000",
+       "amount_out": "9969057612",
+       "factory_array": [
+        "0xe3d41d19564922c9952f692c5dd0563030f5f2ef"
+       ],
+       "fee_array": [
+        0
+       ],
+       "path_array": [
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+       ],
+       "pool_array": [
+        "native_0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48_0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+       ],
+       "v4_pool_info_map": {},
+       "v3_pool_info_map": {},
+       "pool_info_map": {
+        "native_0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48_0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": {
+         "token0": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+         "token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+         "pair_address": "native_0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48_0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+         "factory_address": "0xe3d41d19564922c9952f692c5dd0563030f5f2ef",
+         "block_number": 0,
+         "log_index": 0,
+         "pair_type": "NATIVE"
+        }
+       },
+       "curve_pool_info_map": {},
+       "aerodrome_pool_info_map": {},
+       "price": "0",
+       "slice": 1
+      }
+     ],
+     "total_amount_out": "9969057612",
+     "execution_graph": {
+      "nodes": [
+       {
+        "id": "1:0xe3d41d19564922c9952f692c5dd0563030f5f2ef#native_0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48_0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "token_from": "1:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "token_to": "1:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "pool_address": "native_0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48_0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "factory_address": "0xe3d41d19564922c9952f692c5dd0563030f5f2ef",
+        "fee": 0,
+        "amount_in": "7374160950000000000",
+        "amount_out": "9969057612",
+        "percentage": 10000,
+        "dependencies": [],
+        "level": 0
+       }
+      ],
+      "total_amount_in": "7374160950000000000",
+      "total_amount_out": "9969057612"
+     },
+     "v4_pool_info_map": {},
+     "v3_pool_info_map": {},
+     "curve_pool_info_map": {},
+     "pool_info_map": {
+      "1:0xe3d41d19564922c9952f692c5dd0563030f5f2ef#native_0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48_0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": {
+       "token0": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+       "token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+       "pair_address": "native_0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48_0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+       "factory_address": "0xe3d41d19564922c9952f692c5dd0563030f5f2ef",
+       "block_number": 0,
+       "log_index": 0,
+       "pair_type": "NATIVE"
+      }
+     },
+     "aerodrome_pool_info_map": {}
+    }
+   }
+  }
+ },
+ "error": null
+}
